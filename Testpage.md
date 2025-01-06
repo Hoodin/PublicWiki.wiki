@@ -32,6 +32,10 @@ Nog niet besteld
 | VTX Antenna             |                        |                                                               |     |
 |                         |                        |                                                               |     |
 
+
+![Pasted-image-20240917113911-1](https://github.com/user-attachments/assets/7bc6cbe1-ff98-4d2c-9374-bbde986b9ca2)
+
+
 #### Antenne kwam los
 Terug gesoldeerd 
 ![[photo_2024-10-14_17-36-46.png|200]]
